@@ -1,17 +1,3 @@
-/*
- ============================================================================
- shared.h -- PSI (cenario 3) sobre ZKBoo, circuito SHA-256
- Base: ZKBoo (Sobuno), arquivo shared.h original.
- Mudancas em relacao ao original:
-   * tamanhos (ySize, View.x, aleatoriedade) calculados a partir de
-     PSI_NA, PSI_NB e PSI_WBYTES (compile-time, via -D);
-   * as portas *_verify recebem View por ponteiro (o original copiava
-     a View inteira a cada porta);
-   * H, H3 e getAllRandomness generalizados; H3 inclui o enunciado publico;
-   * callbacks de threads do OpenSSL so em OpenSSL < 1.1;
-   * removida a verify() do SHA-256 (agora esta em psi_verifier.c).
- ============================================================================
- */
 #ifndef SHARED_H_
 #define SHARED_H_
 

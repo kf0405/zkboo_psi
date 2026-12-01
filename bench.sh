@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Uso:
 #   R=30 ./bench_media.sh                       # usa todos os núcleos
-#   OMP_NUM_THREADS=1 R=30 ./bench_media.sh     # threads e rodadas
+#   OMP_NUM_THREADS=1 R=30 ./bench.sh     # threads e rodadas
 # Saídas: results_media_t<threads>.csv  e  ambiente.txt (descrição da máquina)
 #
 # Tempos: prover_ms = geração da prova (sem gravar o arquivo);
